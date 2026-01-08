@@ -1,6 +1,6 @@
-# meus_pedidos
+# Meus Pedidos (Cardápio Digital)
 
-A new Flutter project.
+A Flutter project for a Digital Menu application.
 
 ## Getting Started
 
